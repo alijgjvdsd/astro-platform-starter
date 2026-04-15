@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LinaChat from '../components/LinaChat';
+
+export const prerender = false;
+---
+
+<Layout title="Chat sama Lina 🌸">
+    <style>
+        main {
+            padding-top: 0 !important;
+        }
+        .lina-page {
+            padding-top: 0;
+        }
+    </style>
+    <div class="lina-page">
+        <LinaChat client:load />
+    </div>
+</Layout>
